@@ -1,8 +1,20 @@
-{{ site.title }}
-{{ site.description }}
-
-{% unless page.url == "/" %}
-← Back to home
-
-{% endunless %} {{ content }}
-Hosted on GitHub Pages · Design adapted from Dark Matter by Overdusts (MIT)
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{{ site.title }}</title>
+  <style>@import url("{{ '/assets/css/style.css' | relative_url }}");</style>
+</head>
+<body>
+  <header class="site-header">
+    <h1>{{ site.title }}</h1>
+    <p>{{ site.description }}</p>
+  </header>
+  <main class="wrap">
+    {% unless page.url == "/" %}<p class="back"><a href="{{ '/' | relative_url }}">&larr; Back to home</a></p>{% endunless %}
+    {{ content }}
+  </main>
+  <footer class="site-footer">Hosted on GitHub Pages · Design adapted from Dark Matter by Overdusts (MIT)</footer>
+</body>
+</html>
