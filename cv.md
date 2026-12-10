@@ -3,15 +3,13 @@ layout: default
 title: CV
 ---
 
-# Margaret W. Thairu
-
- [Download PDF](cv.pdf)
+[Download my CV as a PDF](cv.pdf)
 
 <section class="card" markdown="1">
 
 ## Education
 
-**Ph.D., Entomology**, University of California, Riverside, 2019
+**Ph.D., Entomology**, University of California, Riverside, 2019<br>
 Began at the University of Illinois Urbana-Champaign (Fall 2014 to Summer 2017) and transferred to UCR to continue work with Dr. Allison K. Hansen. Advisor: Allison K. Hansen.
 
 **M.S., Entomology**, University of Wisconsin–Madison, 2014
@@ -24,25 +22,25 @@ Began at the University of Illinois Urbana-Champaign (Fall 2014 to Summer 2017) 
 
 ## Professional experience
 
-**Research Scientist**, Fall 2024 to present
+**Research Scientist**, Fall 2024 to present<br>
 Dr. Jo Handelsman, University of Wisconsin–Madison, Department of Plant Pathology and Wisconsin Institute for Discovery
 
-**Postdoctoral Researcher**, Summer 2022 to Summer 2024
+**Postdoctoral Researcher**, Summer 2022 to Summer 2024<br>
 Co-advised by Dr. Jo Handelsman (Department of Plant Pathology and Wisconsin Institute for Discovery) and Dr. Kris Sankaran (Department of Statistics and Wisconsin Institute for Discovery), University of Wisconsin–Madison
 
-**Postdoctoral Researcher**, Fall 2019 to Spring 2022
+**Postdoctoral Researcher**, Fall 2019 to Spring 2022<br>
 Dr. Cameron Currie, University of Wisconsin–Madison, Department of Bacteriology
 
-**Teaching Assistant / Graduate Student Research Assistant**, Fall 2017 to Spring 2019
+**Teaching Assistant / Graduate Student Research Assistant**, Fall 2017 to Spring 2019<br>
 Dr. Allison K. Hansen Laboratory, University of California, Riverside, Department of Entomology
 
-**Teaching Assistant / Graduate Student Research Assistant**, Fall 2014 to Summer 2017
+**Teaching Assistant / Graduate Student Research Assistant**, Fall 2014 to Summer 2017<br>
 Dr. Allison K. Hansen Laboratory, University of Illinois Urbana-Champaign, Department of Entomology
 
-**Graduate Student Assistant (M.S.)**, Summer 2011 to Spring 2014
+**Graduate Student Assistant (M.S.)**, Summer 2011 to Spring 2014<br>
 Dr. Johanne Brunet Laboratory, University of Wisconsin–Madison, Department of Entomology
 
-**Research Assistant**, Summer 2010 to Spring 2011
+**Research Assistant**, Summer 2010 to Spring 2011<br>
 Dr. Kimberly Hughes Laboratory, Florida State University, Department of Biological Sciences
 
 </section>
