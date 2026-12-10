@@ -3,18 +3,32 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>{{ site.title }}</title>
+  <title>{% if page.title and page.url != "/" %}{{ page.title }} · {% endif %}{{ site.title }}</title>
   <style>@import url("{{ '/assets/css/style.css' | relative_url }}");</style>
 </head>
 <body>
-  <header class="site-header">
-    <h1>{{ site.title }}</h1>
-    <p>{{ site.description }}</p>
-  </header>
-  <main class="wrap">
-    {% unless page.url == "/" %}<p class="back"><a href="{{ '/' | relative_url }}">&larr; Back to home</a></p>{% endunless %}
-    {{ content }}
-  </main>
-  <footer class="site-footer">Hosted on GitHub Pages · Design adapted from Dark Matter by Overdusts (MIT)</footer>
+  <div class="page">
+    <nav class="sidenav">
+      <a class="sidenav-name" href="{{ '/' | relative_url }}">M. W. Thairu</a>
+      <ul>
+        <li><a href="{{ '/' | relative_url }}" {% if page.url == "/" %}class="active"{% endif %}>Home</a></li>
+        <li><a href="{{ '/cv' | relative_url }}" {% if page.url contains "/cv" %}class="active"{% endif %}>CV</a></li>
+        <li><a href="{{ '/papers' | relative_url }}" {% if page.url contains "/papers" %}class="active"{% endif %}>Papers</a></li>
+        <li><a href="https://github.com/mwthairu">GitHub</a></li>
+        <li><a href="https://scholar.google.com/citations?user=YOUR_SCHOLAR_ID">Google Scholar</a></li>
+      </ul>
+    </nav>
+
+    <div class="content">
+      <header class="site-header">
+        <h1>{{ site.title }}</h1>
+        <p>{{ site.description }}</p>
+      </header>
+      <main class="wrap">
+        {{ content }}
+      </main>
+      <footer class="site-footer">Hosted on GitHub Pages · Design adapted from Dark Matter by Overdusts (MIT)</footer>
+    </div>
+  </div>
 </body>
 </html>
