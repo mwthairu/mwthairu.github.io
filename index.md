@@ -8,7 +8,7 @@ I study host–microbe interactions at the Wisconsin Institute for Discovery, UW
 </section>
 <aside class="card" markdown="1">
 ## Links
-- [CV](cv.pdf)
+- [CV](cv)
 - [Papers](papers)
 - [GitHub](https://github.com/mwthairu)
 </aside>
