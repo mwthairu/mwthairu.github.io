@@ -2,6 +2,7 @@
 layout: default
 title: Papers
 ---
+[Google Scholar](https://scholar.google.com/citations?user=XXXXXXXXXXXX)
 
 # Papers
 
