@@ -1,0 +1,14 @@
+---
+---
+@import "{{ site.theme }}";
+@import url("https://fonts.googleapis.com/css2?family=Geist:wght@400;600;700&family=Geist+Mono&display=swap");
+/* Palette adapted from Dark Matter by Overdusts (MIT) */
+:root{--bg:#09090B;--surface:#18181B;--line:#27272A;--text:#FAFAFA;--text-2:#A1A1AA;--accent:#8B5CF6}
+body{background:var(--bg);color:var(--text-2);font-family:"Geist",system-ui,sans-serif;line-height:1.65}
+#header,#header nav{background:var(--bg);border-bottom:1px solid var(--line);box-shadow:none}
+#header nav ul li a{background:var(--surface);border:1px solid var(--line);color:var(--text);box-shadow:none}
+#main_content,.container{background:transparent}
+h1,h2,h3,h4{color:var(--text);font-weight:600;letter-spacing:-.02em}
+a{color:var(--accent)} a:hover{color:var(--text)}
+code,pre{background:var(--surface);border:1px solid var(--line);color:var(--text);font-family:"Geist Mono",monospace;box-shadow:none}
+hr{border-color:var(--line)}
