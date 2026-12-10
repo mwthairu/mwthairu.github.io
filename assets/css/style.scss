@@ -1,32 +1,111 @@
 ---
 ---
-@import "{{ site.theme }}";
-@import url("https://fonts.googleapis.com/css2?family=Geist:wght@400;600;700&family=Geist+Mono&display=swap");
-/* Palette adapted from Dark Matter by Overdusts (MIT) */
-:root{--bg:#09090B;--surface:#18181B;--line:#27272A;--text:#FAFAFA;--text-2:#A1A1AA;--accent:#8B5CF6}
-body{background:var(--bg);color:var(--text-2);font-family:"Geist",system-ui,sans-serif;line-height:1.65}
-#header,#header nav{background:var(--bg);border-bottom:1px solid var(--line);box-shadow:none}
-#header nav ul li a{background:var(--surface);border:1px solid var(--line);color:var(--text);box-shadow:none}
-#main_content,.container{background:transparent}
-h1,h2,h3,h4{color:var(--text);font-weight:600;letter-spacing:-.02em}
-a{color:var(--accent)} a:hover{color:var(--text)}
-code,pre{background:var(--surface);border:1px solid var(--line);color:var(--text);font-family:"Geist Mono",monospace;box-shadow:none}
-hr{border-color:var(--line)}
-#header h1, header h1{font-weight:1000}
-body{background:
- radial-gradient(600px 600px at 50% -180px, rgba(139,92,246,.18), transparent 70%),
- var(--bg) !important}
-body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.35;
- background-image:linear-gradient(#27272A 1px,transparent 1px),linear-gradient(90deg,#27272A 1px,transparent 1px);
- background-size:72px 72px;
- -webkit-mask-image:radial-gradient(ellipse 70% 55% at 50% 0%,#000 30%,transparent 75%);
- mask-image:radial-gradient(ellipse 70% 55% at 50% 0%,#000 30%,transparent 75%)}
-.site-header{text-align:center;padding:56px 20px 24px}
-.site-header h1{font-size:2.4rem;font-weight:800;margin:0}
-.site-header p{margin:.5rem 0 0}
-.wrap{max-width:980px;margin:0 auto;padding:0 20px 40px}
-.grid{display:grid;grid-template-columns:1fr 260px;gap:24px;align-items:start}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:20px 24px}
-.card h2{margin-top:0}
-.site-footer{text-align:center;padding:24px;border-top:1px solid var(--line);font-size:.85rem}
-@media(max-width:720px){.grid{grid-template-columns:1fr}}
+
+/* Dark Matter-style theme for mwthairu.github.io */
+
+:root {
+  --bg: #0b0d12;
+  --surface: #141821;
+  --line: #262c38;
+  --text: #e6e8ee;
+  --text-2: #9aa3b2;
+  --accent: #7cc4ff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+h1, h2, h3 { line-height: 1.25; margin: 1.4em 0 0.5em; }
+h1 { font-size: 2rem; }
+h2 { font-size: 1.35rem; margin-top: 0; }
+h3 { font-size: 1.05rem; color: var(--text-2); text-transform: uppercase; letter-spacing: 0.04em; }
+
+/* Header and footer */
+.site-header {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 3rem 1.25rem 1rem;
+  border-bottom: 1px solid var(--line);
+}
+.site-header h1 { margin: 0; font-size: 2.2rem; }
+.site-header p { margin: 0.3rem 0 0; color: var(--text-2); }
+
+.site-footer {
+  max-width: 860px;
+  margin: 3rem auto 0;
+  padding: 1.5rem 1.25rem 3rem;
+  border-top: 1px solid var(--line);
+  color: var(--text-2);
+  font-size: 0.85rem;
+}
+
+/* Main column */
+.wrap {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem;
+}
+
+/* Cards */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 1.25rem 1.5rem;
+  margin: 1.25rem 0;
+}
+.card > :last-child { margin-bottom: 0; }
+.card ul { padding-left: 1.2rem; }
+.card li { margin: 0.45rem 0; }
+
+/* Two-column grid */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+}
+@media (max-width: 640px) {
+  .grid { grid-template-columns: 1fr; }
+}
+
+/* Back link */
+.back { font-size: 0.9rem; margin: 0 0 1rem; }
+
+strong { color: #fff; }
+
+/* Purple top glow (kept from your earlier style) */
+body {
+  background:
+    radial-gradient(600px 600px at 50% -180px, rgba(139, 92, 246, .18), transparent 70%),
+    var(--bg) !important;
+}
+
+/* Faded grid (kept from your earlier style) */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  opacity: .35;
+  background-image:
+    linear-gradient(#27272A 1px, transparent 1px),
+    linear-gradient(90deg, #27272A 1px, transparent 1px);
+  background-size: 72px 72px;
+  -webkit-mask-image: radial-gradient(ellipse 70% 55% at 50% 0%, #000 30%, transparent 75%);
+  mask-image: radial-gradient(ellipse 70% 55% at 50% 0%, #000 30%, transparent 75%);
+}
+
+/* Bold name in the header */
+#header h1,
+.site-header h1 { font-weight: 800; }
