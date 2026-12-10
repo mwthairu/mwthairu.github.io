@@ -12,7 +12,7 @@ h1,h2,h3,h4{color:var(--text);font-weight:600;letter-spacing:-.02em}
 a{color:var(--accent)} a:hover{color:var(--text)}
 code,pre{background:var(--surface);border:1px solid var(--line);color:var(--text);font-family:"Geist Mono",monospace;box-shadow:none}
 hr{border-color:var(--line)}
-#header h1, header h1{font-weight:800}
+#header h1, header h1{font-weight:1000}
 body{background:
  radial-gradient(600px 600px at 50% -180px, rgba(139,92,246,.18), transparent 70%),
  var(--bg) !important}
